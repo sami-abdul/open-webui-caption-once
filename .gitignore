@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local test assets (supply your own)
+sample.png
+*.webui.db
+webui.db
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
